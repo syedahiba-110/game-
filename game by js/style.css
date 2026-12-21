@@ -1,0 +1,117 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #19152e, #563b7a);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    padding: 20px;
+}
+
+.game-container {
+    background: #292342;
+    width: 100%;
+    max-width: 500px;
+    padding: 35px 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px #00000050;
+}
+
+h1 {
+    color: #d6a5ff;
+    margin-bottom: 12px;
+}
+
+.game-container > p {
+    color: #cfc2df;
+    margin-bottom: 25px;
+}
+
+.game-info {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 25px;
+    color: #ffd166;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.card {
+    height: 85px;
+    background: #8b5cf6;
+    color: white;
+    border: 2px solid #bb86fc;
+    border-radius: 12px;
+    font-size: 35px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card:hover:not(:disabled) {
+    background: #a78bfa;
+    transform: scale(1.05);
+}
+
+.card:disabled {
+    opacity: 1;
+    cursor: default;
+    background: #39785c;
+    border-color: #65c995;
+}
+
+#message {
+    color: #ffd166;
+    font-size: 18px;
+    margin-bottom: 20px;
+    min-height: 25px;
+}
+
+#hideBtn,
+#restartBtn {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 5px;
+}
+
+#hideBtn {
+    background: #bb86fc;
+    color: #241532;
+}
+
+#hideBtn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+#restartBtn {
+    background: #ffd166;
+    color: #292342;
+}
+
+@media (max-width: 400px) {
+    .card {
+        height: 65px;
+        font-size: 25px;
+    }
+
+    .cards {
+        gap: 8px;
+    }
+}
